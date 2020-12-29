@@ -3,3 +3,8 @@
 ** Model - [FHD 1080P](https://www.aliexpress.com/item/32852292537.html)
 ** Thoughts - good image quality, good RTSP support, significant DOA rate (5% to 10% of cameras arrive non functional), high error rate / lossy transmission in RTSP stream, weak WiFi connectivity.
 ** Recommended? no.
+* Manufacturer:
+** VStarCam
+** Model - [Not clear..](https://www.aliexpress.com/item/32875580059.html)
+** Thoughts - Higher unit price but better build quality than the Besder cameras.  Also have PTZ control (CamView doesn't leverage that).  A better bet overall.
+** Recommended? yes.
